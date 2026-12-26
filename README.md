@@ -9,7 +9,7 @@
 <br/>
 
 <img src="https://img.shields.io/badge/SYSTEM-ONLINE-00D9FF?style=for-the-badge&labelColor=050A14"/>
-<img src="https://img.shields.io/badge/ACCESS- GRANTED-00D9FF?style=for-the-badge&labelColor=050A14"/>
+<img src="https://img.shields.io/badge/ACCESS-GRANTED-00D9FF?style=for-the-badge&labelColor=050A14"/>
 <img src="https://img.shields.io/badge/MODE-LEARNING%20%26%20CREATING-00D9FF?style=for-the-badge&labelColor=050A14"/>
 
 <br/><br/>
@@ -77,11 +77,11 @@ I'm currently on a journey of learning, experimenting, improving my skills, and 
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,c,html,css,js,react,nodejs,git,github,vscode&theme=dark&perline=6"/>
+<img src="https://skillicons.dev/icons?i=c,python,html,css,js,cs,dotnet,git,github,visualstudio&theme=dark&perline=5"/>
 
 <br/>
 
-<sub>Technologies shown are examples. Keep only the languages and tools she actually uses or is learning.</sub>
+<sub>Currently learning and exploring these technologies.</sub>
 
 </div>
 
@@ -119,7 +119,7 @@ I'm currently on a journey of learning, experimenting, improving my skills, and 
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/yashika-chawla/yashika-chawla/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake"/>
+<p>My GitHub activity is reflected in the contribution graph on my profile. Every commit is one more step forward.</p>
 
 </div>
 
